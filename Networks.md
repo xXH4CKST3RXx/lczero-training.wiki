@@ -1,3 +1,5 @@
-# Networks
-
 [HXR-T10-00203](https://www.dropbox.com/s/im0zi0nws0bwsm8/hxr-T10-swa-203000.pb.gz?dl=0)
+
+```
+lc0 selfplay --visits=10000 --cpuct=1.32 --cpuct-at-root=1.9 --root-has-own-cpuct-params=true --resign-percentage=2.0 --resign-playthrough=20 --temperature=0.9 --temp-endgame=0.45 --tempdecay-delay-moves=20 --tempdecay-moves=100 --temp-cutoff-move=60 --temp-visit-offset=-0.8 --fpu-strategy=reduction --fpu-value=0.23 --fpu-strategy-at-root=absolute --fpu-value-at-root=1.0 --minimum-kldgain-per-node=0.000040 --policy-softmax-temp=1.4 --resign-wdlstyle=true --noise-epsilon=0.1 --noise-alpha=0.12 --sticky-endgames=true --moves-left-max-effect=0.2 --moves-left-threshold=0.0 --moves-left-slope=0.007 --moves-left-quadratic-factor=0.85 --moves-left-scaled-factor=0.15 --moves-left-constant-factor=0.0 --parallelism=32 --training
+```
